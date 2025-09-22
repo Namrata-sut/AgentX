@@ -1,0 +1,12 @@
+streamlit
+pandas
+openpyxl
+langchain
+openai
+python-dotenv
+langchain_community
+langchain_openai
+langchain_experimental
+langchain-google-genai
+psycopg2
+pypdf
